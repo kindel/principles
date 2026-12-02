@@ -121,8 +121,9 @@ COMPANY_META = collections.OrderedDict([
         # Definitions come from The Medtronic Mindset in the
         # Internships and Rotation Program brochure (FY23), published at:
         # https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf
-        # The last two definitions are leading excerpts before the dash.
-        # Their omitted clauses inform authored calibration, not quotations.
+        # Two published sentences use an em dash. The definitions keep the
+        # full wording, with those dashes folded to ASCII hyphens.
         "source": "https://www.medtronic.com/en-us/our-company/careers/culture.html",
+        "calibration": "unpublished",
     }),
 ])

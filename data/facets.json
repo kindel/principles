@@ -5207,18 +5207,6 @@
       ],
       "rows": [
         {
-          "principle": 11005,
-          "id": "pressure-to-cross-a-line"
-        },
-        {
-          "principle": 11005,
-          "id": "an-inaccurate-result"
-        },
-        {
-          "principle": 11005,
-          "id": "a-concern-about-conduct"
-        },
-        {
           "id": "a-shortcut-to-the-target",
           "situation": "A shortcut to the target",
           "under": "Accepts a dishonest step because the target matters.",

@@ -155,10 +155,13 @@ class FacetSharingTest(unittest.TestCase):
                     facet = facet_by_id(self.facets, fid)
                     self.assertTrue(any(r.get("words") == "generated" for r in facet["rows"]))
         # Ethical conduct needs its own table, not the relationship table.
+        # Medtronic calibration is unpublished, so this facet is generated
+        # rows only: there is no record row to reference.
         ethics = facet_by_id(self.facets, "ethical-boundaries")
-        self.assertEqual(
-            {"pressure-to-cross-a-line", "an-inaccurate-result", "a-concern-about-conduct"},
-            set(rows_for_principle_on_facet(ethics, 11005)))
+        self.assertEqual([11005], ethics["principles"])
+        self.assertEqual([], rows_for_principle_on_facet(ethics, 11005))
+        self.assertTrue(all(r.get("words") == "generated" for r in ethics["rows"]))
+        self.assertGreaterEqual(len(ethics["rows"]), 1)
 
 
 class FacetStructureTest(unittest.TestCase):

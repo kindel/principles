@@ -217,10 +217,10 @@ generated set marked as generated.
   The Medtronic Mindset in its Internships and Rotation Program
   brochure (FY23),
   https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf.
-  Foster Belonging and Deliver Results the Right Way use leading excerpts
-  before the dash, closed with a period. Their omitted clauses inform authored
-  calibration. The final name omits the ellipsis, and Move with Speed and
+  Definitions keep the published wording, with em dashes folded to ASCII
+  hyphens. The final name omits the ellipsis, and Move with Speed and
   Decisiveness uses the culture page's "and" rather than the brochure's ampersand.
+  Calibration is unpublished, so the records ship `rows: []`.
   `block` in
   `scripts/companies.py` is the registry, and claiming the next free block is
   the whole of adding a company. A new principle takes the next free number in

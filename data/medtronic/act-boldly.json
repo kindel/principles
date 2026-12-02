@@ -19,53 +19,13 @@
     {
       "id": "smart-risks",
       "label": "smart risks",
-      "kind": "facet",
-      "rows": [
-        "a-risk-worth-taking"
-      ]
+      "kind": "equivalent"
     },
     {
       "id": "big-ideas",
       "label": "big ideas",
-      "kind": "facet",
-      "rows": [
-        "a-bigger-opportunity",
-        "a-familiar-method"
-      ]
+      "kind": "equivalent"
     }
   ],
-  "rows": [
-    {
-      "id": "a-bigger-opportunity",
-      "situation": "When the current plan misses a bigger opportunity",
-      "under": "Keeps the familiar plan without asking what more is possible.",
-      "justRight": "Names the bigger outcome and a small test that could show whether it is worth pursuing.",
-      "over": "Replaces the plan with a grand ambition that has no first step.",
-      "words": "authored"
-    },
-    {
-      "id": "a-risk-worth-taking",
-      "situation": "When an experiment could fail",
-      "under": "Waits for a guarantee and never tests the idea.",
-      "justRight": "Names the possible loss, limits the exposure, and agrees when to stop or expand the test.",
-      "over": "Commits the whole budget before checking the assumption that could sink the idea.",
-      "words": "authored"
-    },
-    {
-      "id": "an-uncomfortable-result",
-      "situation": "When the experiment challenges the idea",
-      "under": "Explains away the result and keeps the original pitch.",
-      "justRight": "Uses the result to change the next test or stop the bet.",
-      "over": "Drops the whole ambition after one weak result without checking what the test actually showed.",
-      "words": "authored"
-    },
-    {
-      "id": "a-familiar-method",
-      "situation": "When the familiar method limits the result",
-      "under": "Keeps optimizing a method that cannot reach the goal.",
-      "justRight": "Tests a different approach against the outcome before asking the team to switch.",
-      "over": "Replaces a working method for novelty and leaves the team to absorb the disruption.",
-      "words": "authored"
-    }
-  ]
+  "rows": []
 }

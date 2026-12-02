@@ -19,54 +19,13 @@
     {
       "id": "thoughtful-speed",
       "label": "thoughtful speed",
-      "kind": "facet",
-      "rows": [
-        "a-thoughtful-call",
-        "an-approval-that-adds-nothing"
-      ]
+      "kind": "equivalent"
     },
     {
       "id": "cross-team-partnership",
       "label": "cross-team partnership",
-      "kind": "facet",
-      "rows": [
-        "across-a-budget-boundary",
-        "learning-across-teams"
-      ]
+      "kind": "equivalent"
     }
   ],
-  "rows": [
-    {
-      "id": "a-thoughtful-call",
-      "situation": "When enough is known to decide",
-      "under": "Waits for complete certainty while the opportunity passes.",
-      "justRight": "Makes the reversible call with the available evidence and states what would change it.",
-      "over": "Makes the call before checking a known risk that would be hard to undo.",
-      "words": "authored"
-    },
-    {
-      "id": "across-a-budget-boundary",
-      "situation": "When the next step crosses a budget boundary",
-      "under": "Waits for the reporting lines to sort it out.",
-      "justRight": "Brings the people who own the work and budget together to agree the next step.",
-      "over": "Commits another team to spending or work without involving its owner.",
-      "words": "authored"
-    },
-    {
-      "id": "an-approval-that-adds-nothing",
-      "situation": "When an approval adds no useful check",
-      "under": "Keeps waiting because the step has always been there.",
-      "justRight": "Asks the process owner to remove the duplicate step while keeping the check that catches real risk.",
-      "over": "Skips every approval and discovers too late which one protected the work.",
-      "words": "authored"
-    },
-    {
-      "id": "learning-across-teams",
-      "situation": "When another team already knows the answer",
-      "under": "Repeats the investigation rather than asking outside the team.",
-      "justRight": "Asks the person who knows and shares the answer with everyone depending on the decision.",
-      "over": "Asks every group for agreement and turns a small question into a long review.",
-      "words": "authored"
-    }
-  ]
+  "rows": []
 }

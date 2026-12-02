@@ -146,6 +146,11 @@ class ValidatorTest(unittest.TestCase):
         rec["id"] = 8001
         self.assertClean(rec)
 
+    def test_unpublished_calibration_may_not_invent_rows(self):
+        rec = record(company="generic")
+        rec["id"] = 8001
+        self.assertCaught(rec, "calibration is unpublished, so rows must be empty")
+
     def test_a_string_preamble_is_projected(self):
         errs = []
         index = expected_index({cid: [] for cid in COMPANY_META}, {}, errs)
