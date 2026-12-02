@@ -211,12 +211,12 @@ generated set marked as generated.
   https://www.blueorigin.com/careers/work-culture. The Marine Corps source is
   the official TECOM / The Basic School Officership Foundations handout,
   https://www.trngcmd.marines.mil/Portals/207/Site%20Images/TBS/B1X0099XQ%20Officership%20Foundations.pdf.
-  Medtronic's The Medtronic Mindset names come from
-  https://www.medtronic.com/en-us/our-company/careers/culture.html.
-  That page has no definitions. The one-sentence wording comes from
-  The Medtronic Mindset in its Internships and Rotation Program
-  brochure (FY23),
-  https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf.
+  Medtronic's source is The Medtronic Mindset in its Internships and
+  Rotation Program brochure (FY23),
+  https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf,
+  which publishes the one-sentence wording of each norm. The culture page
+  at https://www.medtronic.com/en-us/our-company/careers/culture.html
+  names the five norms and has no definitions; it stays in Further reading.
   Definitions keep the published wording, with em dashes folded to ASCII
   hyphens. The final name omits the ellipsis, and Move with Speed and
   Decisiveness uses the culture page's "and" rather than the brochure's ampersand.
