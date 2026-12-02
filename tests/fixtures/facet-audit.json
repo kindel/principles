@@ -696,13 +696,13 @@
       "id": 11004,
       "decision": "map",
       "facets": ["belonging"],
-      "reason": "The belonging table invites missing voices, removes barriers, and enables contribution. The omitted source clause about learning from and amplifying different perspectives informs the local rows and terms. team-for-the-outcome is hiring composition, and mutual-respect adds unrelated repair behavior."
+      "reason": "The belonging table invites missing voices, removes barriers, and enables contribution. The published wording also covers learning from and amplifying different perspectives, which that table already covers. team-for-the-outcome is hiring composition, and mutual-respect adds unrelated repair behavior."
     },
     {
       "id": 11005,
       "decision": "map",
       "facets": ["deliver-results", "highest-standards", "ethical-boundaries"],
-      "reason": "Accountability and quality fit deliver-results and highest-standards. The new ethical-boundaries table covers refusing unethical shortcuts even under target pressure, informed by the omitted no-exceptions clause. earn-trust covers candor and relationships, not the full ethical boundary."
+      "reason": "Accountability and quality fit deliver-results and highest-standards. The published wording also requires the highest standards of ethics and quality with no exceptions, which is why ethical-boundaries is a generated-only table for refusing unethical shortcuts under target pressure. earn-trust covers candor and relationships, not the full ethical boundary."
     }
   ]
 }

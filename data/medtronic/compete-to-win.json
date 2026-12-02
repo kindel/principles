@@ -15,16 +15,6 @@
       "id": "win-through-customer-value",
       "label": "win through customer value",
       "kind": "equivalent"
-    },
-    {
-      "id": "unmet-needs",
-      "label": "unmet needs",
-      "kind": "equivalent"
-    },
-    {
-      "id": "competitive-awareness",
-      "label": "competitive awareness",
-      "kind": "equivalent"
     }
   ],
   "rows": []
