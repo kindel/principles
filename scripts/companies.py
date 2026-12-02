@@ -113,4 +113,16 @@ COMPANY_META = collections.OrderedDict([
             "second set of principles."
         ),
     }),
+    ("medtronic", {
+        "block": 11000,
+        "name": "Medtronic",
+        "set": "The Medtronic Mindset",
+        # The culture page publishes the five names, but no definitions.
+        # Definitions come from The Medtronic Mindset in the
+        # Internships and Rotation Program brochure (FY23), published at:
+        # https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf
+        # The last two definitions are leading excerpts before the dash.
+        # Their omitted clauses inform authored calibration, not quotations.
+        "source": "https://www.medtronic.com/en-us/our-company/careers/culture.html",
+    }),
 ])

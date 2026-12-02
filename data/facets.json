@@ -308,7 +308,8 @@
         3011,
         6001,
         7001,
-        8009
+        8009,
+        11001
       ],
       "rows": [
         {
@@ -463,7 +464,8 @@
         6007,
         8010,
         9006,
-        10008
+        10008,
+        11003
       ],
       "rows": [
         {
@@ -641,7 +643,8 @@
         6002,
         8001,
         5002,
-        9002
+        9002,
+        11002
       ],
       "rows": [
         {
@@ -1663,7 +1666,8 @@
         1014,
         3009,
         8014,
-        9003
+        9003,
+        11005
       ],
       "rows": [
         {
@@ -1959,7 +1963,8 @@
         1007,
         3013,
         8007,
-        9011
+        9011,
+        11005
       ],
       "rows": [
         {
@@ -2697,7 +2702,8 @@
       "id": "push-the-boundary",
       "label": "push the boundary",
       "principles": [
-        2006
+        2006,
+        11002
       ],
       "rows": [
         {
@@ -3581,7 +3587,8 @@
       "id": "belonging",
       "label": "belonging",
       "principles": [
-        5004
+        5004,
+        11004
       ],
       "rows": [
         {
@@ -3764,7 +3771,8 @@
       "id": "break-down-silos",
       "label": "break down silos",
       "principles": [
-        6003
+        6003,
+        11003
       ],
       "rows": [
         {
@@ -5187,6 +5195,75 @@
           "under": "Guesses from last quarter and overloads them.",
           "justRight": "Checks what they are trained to do before you accept the work.",
           "over": "Runs a survey of capacity so long that the work is already late.",
+          "words": "generated"
+        }
+      ]
+    },
+    {
+      "id": "ethical-boundaries",
+      "label": "ethical boundaries",
+      "principles": [
+        11005
+      ],
+      "rows": [
+        {
+          "principle": 11005,
+          "id": "pressure-to-cross-a-line"
+        },
+        {
+          "principle": 11005,
+          "id": "an-inaccurate-result"
+        },
+        {
+          "principle": 11005,
+          "id": "a-concern-about-conduct"
+        },
+        {
+          "id": "a-shortcut-to-the-target",
+          "situation": "A shortcut to the target",
+          "under": "Accepts a dishonest step because the target matters.",
+          "justRight": "Rejects the dishonest step and brings a lawful, honest alternative with its effect on the target.",
+          "over": "Labels every unconventional option dishonest without examining how it works.",
+          "words": "generated"
+        },
+        {
+          "id": "a-favorable-reporting-error",
+          "situation": "A favorable reporting error",
+          "under": "Keeps the error because correcting it would hurt the result.",
+          "justRight": "Corrects the affected numbers and alerts the people who used them to decide.",
+          "over": "Freezes all reporting while rechecking unrelated numbers with no reason to doubt them.",
+          "words": "generated"
+        },
+        {
+          "id": "a-top-performers-conduct",
+          "situation": "A top performer's conduct",
+          "under": "Excuses misconduct because the person delivers.",
+          "justRight": "Applies the same conduct standard and gets the concern reviewed on the facts.",
+          "over": "Declares the person guilty in public before the review can establish what happened.",
+          "words": "generated"
+        },
+        {
+          "id": "an-unclear-boundary",
+          "situation": "An unclear boundary",
+          "under": "Assumes silence means permission and proceeds.",
+          "justRight": "Pauses the affected step and asks the responsible person for a clear ruling.",
+          "over": "Stops unrelated work whenever any question about a boundary comes up.",
+          "words": "generated"
+        },
+        {
+          "id": "a-person-speaks-up",
+          "situation": "A person speaks up",
+          "under": "Discourages the report because it could delay delivery.",
+          "justRight": "Makes it safe to raise the concern and routes it for review without retaliation.",
+          "over": "Shares the allegation widely to demonstrate seriousness and exposes the person who raised it.",
+          "words": "generated"
+        },
+        {
+          "id": "a-conflict-of-interest",
+          "situation": "A conflict of interest",
+          "under": "Keeps a personal interest hidden while influencing the decision.",
+          "justRight": "Discloses the interest and steps out of the decision when needed.",
+          "over": "Treats any prior acquaintance as a reason to exclude someone without checking whether it creates a conflict.",
           "words": "generated"
         }
       ]

@@ -1,0 +1,71 @@
+{
+  "id": 11004,
+  "slug": "foster-belonging",
+  "company": "medtronic",
+  "name": "Foster Belonging",
+  "sort": 4,
+  "definition": "We will deliver better performance when we apply the strength of our differences and appreciate everyone for who they truly are.",
+  "terms": [
+    {
+      "id": "foster-belonging",
+      "label": "foster belonging",
+      "kind": "alias"
+    },
+    {
+      "id": "inclusive-participation",
+      "label": "inclusive participation",
+      "kind": "equivalent"
+    },
+    {
+      "id": "amplify-different-voices",
+      "label": "amplify different voices",
+      "kind": "facet",
+      "rows": [
+        "a-view-not-yet-heard",
+        "credit-for-an-overlooked-idea"
+      ]
+    },
+    {
+      "id": "learn-from-differences",
+      "label": "learn from differences",
+      "kind": "facet",
+      "rows": [
+        "learning-from-a-different-experience"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "a-view-not-yet-heard",
+      "situation": "When the same voices lead the discussion",
+      "under": "Reads silence as agreement and moves on.",
+      "justRight": "Invites a missing perspective and gives the person room to explain it in their own words.",
+      "over": "Puts someone on the spot to speak for everyone with a similar background.",
+      "words": "authored"
+    },
+    {
+      "id": "learning-from-a-different-experience",
+      "situation": "When someone sees the problem differently",
+      "under": "Dismisses the view because it does not match their own experience.",
+      "justRight": "Asks what the person has seen and uses that insight to test the plan.",
+      "over": "Treats one experience as the answer for everyone and stops testing the idea.",
+      "words": "authored"
+    },
+    {
+      "id": "credit-for-an-overlooked-idea",
+      "situation": "When an overlooked idea helps the team",
+      "under": "Repeats the idea without naming the person who raised it.",
+      "justRight": "Credits the person and makes sure their reasoning reaches the people making the decision.",
+      "over": "Talks over the person while trying to promote their contribution.",
+      "words": "authored"
+    },
+    {
+      "id": "a-barrier-to-contribution",
+      "situation": "When a team habit keeps someone out",
+      "under": "Expects the person to fit the habit and leaves the barrier in place.",
+      "justRight": "Changes the habit so the person can contribute fully while keeping clear expectations for the work.",
+      "over": "Lowers expectations instead of removing the barrier to meeting them.",
+      "words": "authored"
+    }
+  ]
+}

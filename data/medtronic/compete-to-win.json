@@ -1,0 +1,71 @@
+{
+  "id": 11002,
+  "slug": "compete-to-win",
+  "company": "medtronic",
+  "name": "Compete to Win",
+  "sort": 2,
+  "definition": "We will work together with a relentless drive to win, looking outside at markets, competitors, and customers to solve unmet needs and challenging ourselves to lead.",
+  "terms": [
+    {
+      "id": "compete-to-win",
+      "label": "compete to win",
+      "kind": "alias"
+    },
+    {
+      "id": "win-through-customer-value",
+      "label": "win through customer value",
+      "kind": "equivalent"
+    },
+    {
+      "id": "unmet-needs",
+      "label": "unmet needs",
+      "kind": "facet",
+      "rows": [
+        "an-unmet-need"
+      ]
+    },
+    {
+      "id": "competitive-awareness",
+      "label": "competitive awareness",
+      "kind": "facet",
+      "rows": [
+        "a-customer-alternative",
+        "defining-the-win"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "an-unmet-need",
+      "situation": "When choosing where to compete",
+      "under": "Starts with what the team wants to build and never asks what customers lack.",
+      "justRight": "Checks unmet needs with customers and chooses a result that would make a meaningful difference.",
+      "over": "Promises to solve every need and spreads the team too thin to lead anywhere.",
+      "words": "authored"
+    },
+    {
+      "id": "a-customer-alternative",
+      "situation": "When a customer has another option",
+      "under": "Dismisses the alternative without finding out why people choose it.",
+      "justRight": "Studies what the alternative does better and picks a gap the team can close for customers.",
+      "over": "Copies every competing feature and loses sight of the need the team set out to solve.",
+      "words": "authored"
+    },
+    {
+      "id": "defining-the-win",
+      "situation": "When agreeing what success means",
+      "under": "Calls the work a win because the task list is complete.",
+      "justRight": "Defines the customer outcome that would make this the better choice and checks progress against it.",
+      "over": "Keeps raising the target so no delivered result ever counts.",
+      "words": "authored"
+    },
+    {
+      "id": "a-shared-win",
+      "situation": "When the result needs several teams",
+      "under": "Protects the local score even when the customer outcome suffers.",
+      "justRight": "Agrees on the shared result and does the handoff that lets the whole team win.",
+      "over": "Pulls everyone into every decision and slows the work that could move independently.",
+      "words": "authored"
+    }
+  ]
+}

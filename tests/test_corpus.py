@@ -86,6 +86,24 @@ class CorpusTest(unittest.TestCase):
             code = validate.main()
         self.assertEqual(0, code, "scripts/validate.py failed:\n" + out.getvalue())
 
+    def test_medtronic_keeps_the_five_published_norms_in_order(self):
+        errs = []
+        records = sorted((rec for _, rec in validate.load_records(errs)["medtronic"]),
+                         key=lambda rec: rec["sort"])
+        self.assertEqual([], errs)
+        self.assertEqual(11000, COMPANY_META["medtronic"]["block"])
+        self.assertEqual(list(range(11001, 11006)), [rec["id"] for rec in records])
+        self.assertEqual([
+            "Act Boldly", "Compete to Win", "Move with Speed and Decisiveness",
+            "Foster Belonging", "Deliver Results the Right Way",
+        ], [rec["name"] for rec in records])
+        for rec in records:
+            self.assertNotIn("group", rec)
+            self.assertTrue(rec["rows"])
+            self.assertTrue(all(row.get("words") == "authored" for row in rec["rows"]))
+        self.assertTrue(records[3]["definition"].endswith("who they truly are."))
+        self.assertTrue(records[4]["definition"].endswith("ethics and quality."))
+
 
 class FixtureTest(unittest.TestCase):
     """The fixture is only worth testing against if it is intact."""

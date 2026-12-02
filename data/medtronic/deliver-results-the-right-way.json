@@ -1,0 +1,80 @@
+{
+  "id": 11005,
+  "slug": "deliver-results-the-right-way",
+  "company": "medtronic",
+  "name": "Deliver Results the Right Way",
+  "sort": 5,
+  "definition": "We will hold ourselves accountable for our results, operating to the highest standards of ethics and quality.",
+  "terms": [
+    {
+      "id": "deliver-results-the-right-way",
+      "label": "deliver results the right way",
+      "kind": "alias"
+    },
+    {
+      "id": "accountable-and-ethical-delivery",
+      "label": "accountable and ethical delivery",
+      "kind": "equivalent"
+    },
+    {
+      "id": "quality-without-shortcuts",
+      "label": "quality without shortcuts",
+      "kind": "facet",
+      "rows": [
+        "quality-before-release"
+      ]
+    },
+    {
+      "id": "ethical-boundaries",
+      "label": "ethical boundaries",
+      "kind": "facet",
+      "rows": [
+        "pressure-to-cross-a-line",
+        "an-inaccurate-result",
+        "a-concern-about-conduct"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "owning-the-delivery",
+      "situation": "When a commitment is at risk",
+      "under": "Waits for someone else to notice the miss.",
+      "justRight": "Owns the gap, gives a realistic recovery plan, and follows through until the result is usable.",
+      "over": "Promises an impossible recovery date to avoid admitting the size of the miss.",
+      "words": "authored"
+    },
+    {
+      "id": "quality-before-release",
+      "situation": "When a quality check finds a defect",
+      "under": "Ships the defect to protect the date.",
+      "justRight": "Holds the affected work, fixes the defect, and tells people what the change means for delivery.",
+      "over": "Holds unrelated work for cosmetic changes that do not affect the quality requirement.",
+      "words": "authored"
+    },
+    {
+      "id": "pressure-to-cross-a-line",
+      "situation": "When a target would require an unethical shortcut",
+      "under": "Treats the target as permission to cross the line.",
+      "justRight": "Refuses the shortcut, raises the conflict, and finds an ethical path even when the target must change.",
+      "over": "Treats every unfamiliar approach as misconduct and blocks sound alternatives without checking the facts.",
+      "words": "authored"
+    },
+    {
+      "id": "an-inaccurate-result",
+      "situation": "When a report makes performance look better than it is",
+      "under": "Leaves the favorable error in place.",
+      "justRight": "Corrects the report and tells the people who relied on it what changed.",
+      "over": "Stops all reporting over an isolated correction instead of fixing the affected result.",
+      "words": "authored"
+    },
+    {
+      "id": "a-concern-about-conduct",
+      "situation": "When someone raises a concern about conduct",
+      "under": "Dismisses the concern because the person involved delivers strong results.",
+      "justRight": "Protects the person raising the concern and takes the facts to the appropriate review.",
+      "over": "Announces guilt before the facts have been checked.",
+      "words": "authored"
+    }
+  ]
+}
