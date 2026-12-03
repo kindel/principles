@@ -140,6 +140,29 @@ class FacetSharingTest(unittest.TestCase):
     def test_index_is_version_5(self):
         self.assertEqual(5, self.index["version"])
 
+    def test_medtronic_composes_existing_behaviors_and_an_ethics_boundary(self):
+        expected = {
+            11001: {"think-big"},
+            11002: {"customer-obsession", "push-the-boundary"},
+            11003: {"bias-for-action", "break-down-silos"},
+            11004: {"belonging"},
+            11005: {"deliver-results", "highest-standards", "ethical-boundaries"},
+        }
+        for pid, facets in expected.items():
+            with self.subTest(principle=pid):
+                self.assertEqual(facets, set(principle_facets_from_index(self.index, pid)))
+                for fid in facets:
+                    facet = facet_by_id(self.facets, fid)
+                    self.assertTrue(any(r.get("words") == "generated" for r in facet["rows"]))
+        # Ethical conduct needs its own table, not the relationship table.
+        # Medtronic calibration is unpublished, so this facet is generated
+        # rows only: there is no record row to reference.
+        ethics = facet_by_id(self.facets, "ethical-boundaries")
+        self.assertEqual([11005], ethics["principles"])
+        self.assertEqual([], rows_for_principle_on_facet(ethics, 11005))
+        self.assertTrue(all(r.get("words") == "generated" for r in ethics["rows"]))
+        self.assertGreaterEqual(len(ethics["rows"]), 1)
+
 
 class FacetStructureTest(unittest.TestCase):
     """Basic structural tests for facets.json."""

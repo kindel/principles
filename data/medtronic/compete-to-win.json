@@ -1,0 +1,21 @@
+{
+  "id": 11002,
+  "slug": "compete-to-win",
+  "company": "medtronic",
+  "name": "Compete to Win",
+  "sort": 2,
+  "definition": "We will work together with a relentless drive to win, looking outside at markets, competitors, and customers to solve unmet needs and challenging ourselves to lead.",
+  "terms": [
+    {
+      "id": "compete-to-win",
+      "label": "compete to win",
+      "kind": "alias"
+    },
+    {
+      "id": "win-through-customer-value",
+      "label": "win through customer value",
+      "kind": "equivalent"
+    }
+  ],
+  "rows": []
+}

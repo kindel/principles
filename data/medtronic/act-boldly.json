@@ -1,0 +1,21 @@
+{
+  "id": 11001,
+  "slug": "act-boldly",
+  "company": "medtronic",
+  "name": "Act Boldly",
+  "sort": 1,
+  "definition": "We will have confidence in our ability to make game changing moves, seizing on opportunities to experiment, optimize, and disrupt, taking smart risks to turn big ideas into realities.",
+  "terms": [
+    {
+      "id": "act-boldly",
+      "label": "act boldly",
+      "kind": "alias"
+    },
+    {
+      "id": "bold-experimentation",
+      "label": "bold experimentation",
+      "kind": "equivalent"
+    }
+  ],
+  "rows": []
+}

@@ -206,10 +206,21 @@ generated set marked as generated.
   addresses a principle by `id` alone and cannot land on the wrong record.
 - Each company owns a block of a thousand ids: Amazon 1000, Arm 2000, Coupang
   3000, Delivery Hero 4000, GitLab 5000, Dawn 6000, Toyota 7000, Generic 8000,
-  Blue Origin 9000, U.S. Marine Corps 10000. Blue Origin's published source is
+  Blue Origin 9000, U.S. Marine Corps 10000, and Medtronic 11000.
+  Blue Origin's published source is
   https://www.blueorigin.com/careers/work-culture. The Marine Corps source is
   the official TECOM / The Basic School Officership Foundations handout,
   https://www.trngcmd.marines.mil/Portals/207/Site%20Images/TBS/B1X0099XQ%20Officership%20Foundations.pdf.
+  Medtronic's source is The Medtronic Mindset in its Internships and
+  Rotation Program brochure (FY23),
+  https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf,
+  which publishes the one-sentence wording of each norm. The culture page
+  at https://www.medtronic.com/en-us/our-company/careers/culture.html
+  names the five norms and has no definitions; it stays in Further reading.
+  Definitions keep the published wording, with em dashes folded to ASCII
+  hyphens. The final name omits the ellipsis, and Move with Speed and
+  Decisiveness uses the culture page's "and" rather than the brochure's ampersand.
+  Calibration is unpublished, so the records ship `rows: []`.
   `block` in
   `scripts/companies.py` is the registry, and claiming the next free block is
   the whole of adding a company. A new principle takes the next free number in
@@ -224,7 +235,7 @@ generated set marked as generated.
   signal that they may be describing the same behavior, so `validate.py` prints
   the list rather than hiding it.
 - `company` is kebab-case and matches the parent directory. Current companies
-  are `generic`, `amazon`, `arm`, `coupang`, `delivery-hero`, `gitlab`, `dawn`, `toyota`, `blue-origin`, and `usmc`.
+  are `generic`, `amazon`, `arm`, `coupang`, `delivery-hero`, `gitlab`, `dawn`, `toyota`, `blue-origin`, `usmc`, and `medtronic`.
 - `group` is optional, and a record carries it when the company publishes its
   set under lenses. Arm has two, `one-arm` and `accelerate-impact`, five
   principles each. Toyota has two, `continuous-improvement` and
@@ -245,7 +256,9 @@ generated set marked as generated.
   Mission first and Have Backbone; Disagree and Commit last (one through 14).
   The U.S. Marine Corps is Know yourself and seek self-improvement first and
   Seek responsibility and take responsibility for your actions last (one through
-  11), the numbered doctrine order Marines recite. Generic, shown as Universal
+  11), the numbered doctrine order Marines recite. Medtronic is Act Boldly
+  first and Deliver Results the Right Way last (one through five), in the
+  culture page's order. Generic, shown as Universal
   Leadership Principles, is Customer Obsession first and Intentional About
   Culture last (one through 15), the order in kindel/principles issue 71.
 - `definition` is the short statement of the principle, transcribed from

@@ -113,4 +113,18 @@ COMPANY_META = collections.OrderedDict([
             "second set of principles."
         ),
     }),
+    ("medtronic", {
+        "block": 11000,
+        "name": "Medtronic",
+        "set": "The Medtronic Mindset",
+        # The culture page names the five norms and has no definitions:
+        # https://www.medtronic.com/en-us/our-company/careers/culture.html
+        # Definitions are transcribed from The Medtronic Mindset in the
+        # Internships and Rotation Program brochure (FY23). The culture page
+        # stays in Further reading.
+        # Two published sentences use an em dash. The definitions keep the
+        # full wording, with those dashes folded to ASCII hyphens.
+        "source": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf",
+        "calibration": "unpublished",
+    }),
 ])

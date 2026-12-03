@@ -1,0 +1,21 @@
+{
+  "id": 11003,
+  "slug": "move-with-speed-and-decisiveness",
+  "company": "medtronic",
+  "name": "Move with Speed and Decisiveness",
+  "sort": 3,
+  "definition": "Built on a foundation of mutual trust, we will work and learn faster, making thoughtful decisions, partnering across reporting structures and budgets, cutting through bureaucracy and overcoming obstacles.",
+  "terms": [
+    {
+      "id": "move-with-speed-and-decisiveness",
+      "label": "move with speed and decisiveness",
+      "kind": "alias"
+    },
+    {
+      "id": "decisive-collaboration",
+      "label": "decisive collaboration",
+      "kind": "equivalent"
+    }
+  ],
+  "rows": []
+}

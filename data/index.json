@@ -1217,6 +1217,68 @@
           ]
         }
       ]
+    },
+    {
+      "id": "medtronic",
+      "name": "Medtronic",
+      "set": "The Medtronic Mindset",
+      "source": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf",
+      "principles": [
+        {
+          "id": 11001,
+          "slug": "act-boldly",
+          "name": "Act Boldly",
+          "sort": 1,
+          "file": "data/medtronic/act-boldly.json",
+          "facets": [
+            "think-big"
+          ]
+        },
+        {
+          "id": 11002,
+          "slug": "compete-to-win",
+          "name": "Compete to Win",
+          "sort": 2,
+          "file": "data/medtronic/compete-to-win.json",
+          "facets": [
+            "customer-obsession",
+            "push-the-boundary"
+          ]
+        },
+        {
+          "id": 11003,
+          "slug": "move-with-speed-and-decisiveness",
+          "name": "Move with Speed and Decisiveness",
+          "sort": 3,
+          "file": "data/medtronic/move-with-speed-and-decisiveness.json",
+          "facets": [
+            "bias-for-action",
+            "break-down-silos"
+          ]
+        },
+        {
+          "id": 11004,
+          "slug": "foster-belonging",
+          "name": "Foster Belonging",
+          "sort": 4,
+          "file": "data/medtronic/foster-belonging.json",
+          "facets": [
+            "belonging"
+          ]
+        },
+        {
+          "id": 11005,
+          "slug": "deliver-results-the-right-way",
+          "name": "Deliver Results the Right Way",
+          "sort": 5,
+          "file": "data/medtronic/deliver-results-the-right-way.json",
+          "facets": [
+            "deliver-results",
+            "ethical-boundaries",
+            "highest-standards"
+          ]
+        }
+      ]
     }
   ]
 }

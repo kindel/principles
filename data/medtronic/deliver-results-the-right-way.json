@@ -1,0 +1,21 @@
+{
+  "id": 11005,
+  "slug": "deliver-results-the-right-way",
+  "company": "medtronic",
+  "name": "Deliver Results the Right Way",
+  "sort": 5,
+  "definition": "We will hold ourselves accountable for our results, operating to the highest standards of ethics and quality - no exceptions.",
+  "terms": [
+    {
+      "id": "deliver-results-the-right-way",
+      "label": "deliver results the right way",
+      "kind": "alias"
+    },
+    {
+      "id": "accountable-and-ethical-delivery",
+      "label": "accountable and ethical delivery",
+      "kind": "equivalent"
+    }
+  ],
+  "rows": []
+}

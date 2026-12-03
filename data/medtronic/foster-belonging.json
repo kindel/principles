@@ -1,0 +1,21 @@
+{
+  "id": 11004,
+  "slug": "foster-belonging",
+  "company": "medtronic",
+  "name": "Foster Belonging",
+  "sort": 4,
+  "definition": "We will deliver better performance when we apply the strength of our differences and appreciate everyone for who they truly are - actively learning from and amplifying different perspectives, experiences, and voices so everyone thrives.",
+  "terms": [
+    {
+      "id": "foster-belonging",
+      "label": "foster belonging",
+      "kind": "alias"
+    },
+    {
+      "id": "inclusive-participation",
+      "label": "inclusive participation",
+      "kind": "equivalent"
+    }
+  ],
+  "rows": []
+}

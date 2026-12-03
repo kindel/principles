@@ -324,6 +324,8 @@ def validate_record(company, filename, rec, errs):
     unpublished = COMPANY_META.get(company, {}).get("calibration") == "unpublished"
     if not rows and not unpublished:
         errs.append("%s: has no rows, so nothing about it is observable" % where)
+    if rows and unpublished:
+        errs.append("%s: calibration is unpublished, so rows must be empty" % where)
 
     local = set()
     for t in rec.get("terms", []):

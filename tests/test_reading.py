@@ -211,6 +211,16 @@ class FurtherReadingTest(unittest.TestCase):
                 "Commandant's Professional Reading List",
             "https://www.usmcu.edu/Academic-Programs/Lejeune-Leadership-Institute/LLI-Professional-Reading-List/":
                 "Commandant's Professional Reading List, Lejeune Leadership Institute",
+            "https://www.medtronic.com/en-us/our-company/careers/culture.html":
+                "Company Culture, Medtronic",
+            "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf":
+                "The Medtronic Mindset, in Medtronic's Internships and Rotation Program brochure (PDF)",
+            "https://www.medtronic.com/en-us/our-company/mission.html":
+                "Our Mission, Medtronic",
+            "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/communications/code-of-conduct-en.pdf":
+                "The Compass, Medtronic Code of Conduct (PDF)",
+            "https://www.medtronic.com/en-us/our-company/governance/principles-ethics.html":
+                "Principles & Ethics, Medtronic",
         }
         seen = {url: 0 for url in expected}
         for name, items in lists():
@@ -225,6 +235,22 @@ class FurtherReadingTest(unittest.TestCase):
                 seen[url] += 1
         for url, title in expected.items():
             self.assertGreater(seen[url], 0, title)
+
+    def test_medtronic_reading_includes_wording_and_mission(self):
+        culture = "https://www.medtronic.com/en-us/our-company/careers/culture.html"
+        brochure = "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf"
+        mission = "https://www.medtronic.com/en-us/our-company/mission.html"
+        for name, items in lists("medtronic"):
+            with self.subTest(file=name):
+                urls = {item["url"] for item in items}
+                self.assertIn(mission, urls)
+                self.assertTrue(urls & {culture, brochure})
+                self.assertTrue(all(urlparse(url).hostname == "www.medtronic.com"
+                                    for url in urls))
+                if not name.endswith("/index.json"):
+                    self.assertIn(len(items), (2, 3))
+                    with open(os.path.join(TEACH, name), encoding="utf-8") as f:
+                        self.assertEqual({"id", "slug", "blog"}, set(json.load(f)))
 
     def test_no_duplicate_urls_in_a_list(self):
         for name, items in lists():

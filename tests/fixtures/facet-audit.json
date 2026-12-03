@@ -673,6 +673,36 @@
       "decision": "map",
       "facets": ["acts-like-an-owner"],
       "reason": "Seek the harder assignment, own the miss, and do not hide behind people you lead. Same owner behavior as Amazon Ownership."
+    },
+    {
+      "id": 11001,
+      "decision": "map",
+      "facets": ["think-big"],
+      "reason": "Big ideas become bounded experiments that can change the plan. The think-big table already balances ambition, a cheap first test, and evidence against overreach. A separate risk facet would repeat that behavior."
+    },
+    {
+      "id": 11002,
+      "decision": "map",
+      "facets": ["customer-obsession", "push-the-boundary"],
+      "reason": "Customer needs determine the win. customer-obsession supplies the unmet-needs behavior; push-the-boundary explicitly compares alternatives and defines winning in customer terms. No new competitiveness table is needed. ruthless-focus is portfolio cutting, not this norm."
+    },
+    {
+      "id": 11003,
+      "decision": "map",
+      "facets": ["bias-for-action", "break-down-silos"],
+      "reason": "Thoughtful reversible decisions and useful reviews fit bias-for-action. Working across reporting structures and budgets fits break-down-silos. simplify-what-you-touch is mostly product complexity, and influence-without-authority is persuasion rather than joint execution."
+    },
+    {
+      "id": 11004,
+      "decision": "map",
+      "facets": ["belonging"],
+      "reason": "The belonging table invites missing voices, removes barriers, and enables contribution. The published wording also covers learning from and amplifying different perspectives, which that table already covers. team-for-the-outcome is hiring composition, and mutual-respect adds unrelated repair behavior."
+    },
+    {
+      "id": 11005,
+      "decision": "map",
+      "facets": ["deliver-results", "highest-standards", "ethical-boundaries"],
+      "reason": "Accountability and quality fit deliver-results and highest-standards. The published wording also requires the highest standards of ethics and quality with no exceptions, which is why ethical-boundaries is a generated-only table for refusing unethical shortcuts under target pressure. earn-trust covers candor and relationships, not the full ethical boundary."
     }
   ]
 }
